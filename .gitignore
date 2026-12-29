@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# node
+node_modules/
+
+# derived images of the official drawings, and the drawings themselves
+# (they are not ours to redistribute; re-fetch with scripts/crawl_official.py
+# and rebuild with tools/segment_all.py)
+work/
+data/img/
+
+# local request log of scripts/serve.py
+logs/
+
+# editor / OS
+.DS_Store
+Thumbs.db

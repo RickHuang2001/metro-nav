@@ -1,0 +1,69 @@
+{
+  "sid": "0126",
+  "name": "上海火车站",
+  "style": "A",
+  "levels": [
+    {"id": "B1", "label": "站厅层", "kind": "hall", "z": -6},
+    {"id": "B2", "label": "站台层", "kind": "platform", "z": -11}
+  ],
+  "regions": [
+    {"id": 1, "level": "B1", "kind": "floor"},
+    {"id": 2, "level": "B1", "kind": "floor"},
+    {"id": 3, "level": "B1", "kind": "floor"},
+    {"id": 4, "level": "B1", "kind": "floor"},
+    {"id": 5, "level": "B1", "kind": "floor"},
+    {"id": 7, "level": "B1", "kind": "floor"},
+    {"id": 8, "level": "B1", "kind": "floor"},
+    {"id": 6, "level": "B2", "kind": "floor"},
+    {"id": 9, "level": "B2", "kind": "floor"},
+    {"id": 10, "level": "B2", "kind": "floor"},
+    {"id": 27, "level": "B2", "kind": "track"},
+    {"id": 28, "level": "B2", "kind": "track"},
+    {"id": 11, "level": "B1", "kind": "nonwalk"},
+    {"id": 12, "level": "B1", "kind": "nonwalk"},
+    {"id": 25, "level": "B1", "kind": "nonwalk"},
+    {"id": 26, "level": "B1", "kind": "nonwalk"},
+    {"id": 13, "level": "B2", "kind": "nonwalk"},
+    {"id": 14, "level": "B2", "kind": "nonwalk"},
+    {"id": 15, "level": "B2", "kind": "nonwalk"},
+    {"id": 16, "kind": "ignore"}, {"id": 17, "kind": "ignore"}, {"id": 18, "kind": "ignore"},
+    {"id": 19, "kind": "ignore"}, {"id": 20, "kind": "ignore"}, {"id": 21, "kind": "ignore"},
+    {"id": 22, "kind": "ignore"}, {"id": 23, "kind": "ignore"}, {"id": 24, "kind": "ignore"}
+  ],
+  "tracks": [
+    {"id": "T1", "level": "B2", "line": 1, "dir": "往莘庄", "region": 27, "a": [1122, 1069], "b": [59, 1069]},
+    {"id": "T2", "level": "B2", "line": 1, "dir": "往富锦路", "region": 28, "a": [59, 1166], "b": [1125, 1166]}
+  ],
+  "exits": [
+    {"id": "1", "label": "1号口", "level": "B1", "pos": [1090, 162], "desc": "铁路南广场"},
+    {"id": "2", "label": "2号口", "level": "B1", "pos": [904, 168], "desc": "铁路南广场"},
+    {"id": "3", "label": "3号口", "level": "B1", "pos": [410, 166], "desc": "秣陵路 民立路"},
+    {"id": "4", "label": "4号口", "level": "B1", "pos": [830, 582], "desc": "秣陵路"},
+    {"id": "5", "label": "5号口", "level": "B1", "pos": [466, 634], "desc": "民立路 天目西路"}
+  ],
+  "connectors": [
+    {"id": "C1a", "type": "escalator", "upper": "B1", "lower": "B2", "upper_pos": [470, 448], "lower_pos": [315, 1105], "upper_ends": [[502, 448], [438, 448]], "lower_ends": [[344, 1105], [287, 1105]], "top": true},
+    {"id": "C1b", "type": "stairs", "upper": "B1", "lower": "B2", "upper_pos": [470, 462], "lower_pos": [315, 1118], "upper_ends": [[502, 462], [438, 462]], "lower_ends": [[344, 1118], [287, 1118]], "top": true},
+    {"id": "C1c", "type": "escalator", "upper": "B1", "lower": "B2", "upper_pos": [470, 476], "lower_pos": [315, 1130], "upper_ends": [[502, 476], [438, 476]], "lower_ends": [[344, 1130], [287, 1130]], "top": true},
+    {"id": "C2a", "type": "escalator", "upper": "B1", "lower": "B2", "upper_pos": [624, 448], "lower_pos": [457, 1105], "upper_ends": [[596, 448], [652, 448]], "lower_ends": [[428, 1105], [486, 1105]], "top": true},
+    {"id": "C2b", "type": "stairs", "upper": "B1", "lower": "B2", "upper_pos": [624, 462], "lower_pos": [457, 1118], "upper_ends": [[596, 462], [652, 462]], "lower_ends": [[428, 1118], [486, 1118]], "top": true},
+    {"id": "C2c", "type": "escalator", "upper": "B1", "lower": "B2", "upper_pos": [624, 476], "lower_pos": [457, 1130], "upper_ends": [[596, 476], [652, 476]], "lower_ends": [[428, 1130], [486, 1130]], "top": true},
+    {"id": "C3a", "type": "escalator", "upper": "B1", "lower": "B2", "upper_pos": [856, 448], "lower_pos": [703, 1105], "upper_ends": [[888, 448], [825, 448]], "lower_ends": [[731, 1105], [675, 1105]], "top": true},
+    {"id": "C3b", "type": "stairs", "upper": "B1", "lower": "B2", "upper_pos": [856, 462], "lower_pos": [703, 1118], "upper_ends": [[888, 462], [825, 462]], "lower_ends": [[731, 1118], [675, 1118]], "top": true},
+    {"id": "C3c", "type": "escalator", "upper": "B1", "lower": "B2", "upper_pos": [856, 476], "lower_pos": [703, 1130], "upper_ends": [[888, 476], [825, 476]], "lower_ends": [[731, 1130], [675, 1130]], "top": true},
+    {"id": "C4a", "type": "escalator", "upper": "B1", "lower": "B2", "upper_pos": [1005, 446], "lower_pos": [867, 1105], "upper_ends": [[973, 446], [1037, 446]], "lower_ends": [[841, 1105], [893, 1105]], "top": true},
+    {"id": "C4b", "type": "stairs", "upper": "B1", "lower": "B2", "upper_pos": [1005, 460], "lower_pos": [867, 1118], "upper_ends": [[973, 460], [1037, 460]], "lower_ends": [[841, 1118], [893, 1118]], "top": true},
+    {"id": "C4c", "type": "escalator", "upper": "B1", "lower": "B2", "upper_pos": [1005, 474], "lower_pos": [867, 1130], "upper_ends": [[973, 474], [1037, 474]], "lower_ends": [[841, 1130], [893, 1130]], "top": true},
+    {"id": "C5", "type": "elevator", "upper": "B1", "lower": "B2", "upper_pos": [722, 452], "lower_pos": [610, 1115]}
+  ],
+  "gates": [
+    {"id": "G1", "level": "B1", "pos": [547, 435], "out_pos": [547, 400]},
+    {"id": "G2", "level": "B1", "pos": [925, 434], "out_pos": [925, 400]},
+    {"id": "G3", "level": "B1", "pos": [569, 495], "out_pos": [540, 516]},
+    {"id": "G4", "level": "B1", "pos": [880, 504], "out_pos": [840, 504]},
+    {"id": "G5", "level": "B1", "pos": [1079, 497], "out_pos": [1119, 497]},
+    {"id": "G6", "level": "B2", "pos": [1177, 1075], "out_pos": [1217, 1075]}
+  ],
+  "pois": [],
+  "notes": "1号线站厅+站台。4号口、5号口经下穿通道（图中两段楼梯）出站。【connectors 细化】原 C1-C4 四组各拆成 3 部设备（每组=北侧扶梯 a + 中间楼梯 b + 南侧扶梯 c），共 4 部楼梯 + 8 部自动扶梯 + 1 部电梯（C5，位置未动）。类型依据：平面图符号每组有 6 条横线（站厅）/4 条横线（站台），分成三条带——中间宽带里有台阶细线=楼梯，两侧窄带内部空白=自动扶梯；轴测图里每组也是三条并排的带子（两侧齿纹、中间较平）。【上端判定 top】依据平面图符号里的“平台”段（条形内明显更亮的一段）：站厅符号亮段=楼梯上端，站台符号亮段=楼梯下端，两层亮段位于相反的端，且与轴测图倾斜方向一致（C1/C3 左下→右上，C2/C4 右下→左上），故 C1、C3 上端在右端，C2、C4 上端在左端，top 全部 true。【扶梯方向】平面图和轴测图上都没有箭头或文字标注扶梯方向，所以全部省略 dir，未猜。【其他】站厅 C4 符号右端（x1038-1049）有一块实心橙色块，与闸机同色，判断为闸机/图例而非楼梯本体，C4 的 ends 只取灰色符号范围 x973-1037；站厅其余橙色条纹块在付费区边界上（闸机），未写成 connector。电梯 C5 沿用原坐标（站厅 (722,452)、站台 (610,1115)），未按图上打叉方框中心改动，以免影响车门锚点。细化后各组中心与原组中心相比略有横移，两层偏移量 x 138-167 px（电梯 112），仍在编译器 45 px 容差内。【闸机】按图上付费区边界上的橙色条纹块补全，共 6 组。站厅 B1：G1 左付费区北侧条带 (547,435)、G2 右付费区北侧条带 (925,434)、G3 左付费区南侧条带 (569,495)、G4 右付费区西侧竖条 (880,504)、G5 右付费区东侧竖条 (1079,497)；站台 B2：G6 站台东端 (1177,1075)，位于站台与「铁路东出站通道」之间（该通道没有写成 exit，out_pos 落在通道内）。out_pos 都取闸机外侧的非付费区地面：G1 (547,400)、G2 (925,400) 是北侧通道；G3 正南 40 px 已到站厅南墙外，改取西南 36 px 的 (540,516)；G4 (840,504) 是两块付费区之间的非付费区；G5 (1119,497) 是 1 号口通道；G6 (1217,1075) 是铁路东出站通道。G1 条带中间 x549-563 是一块实心橙色块（与条纹同色），按「一组闸机可画成几块紧挨的橙色条」仍算同一组，pos 取整条带中心。站厅 C4 楼梯符号右端那块实心橙色块 (1036-1047,442-478) 在付费区内部、贴着楼梯符号，不在付费区边界上，没有写成闸机；B2 通道里的实心橙色方块 (1217-1233,1042-1059) 同样不在边界上，没有写成闸机。【安检】平面图、轴测图和图例里都没有安检机符号或「安检」字样，所以没有写 security。"
+}

@@ -1,0 +1,54 @@
+{
+  "sid": "1821",
+  "name": "航头",
+  "style": "A",
+  "levels": [
+    {"id": "B1", "label": "站厅层", "kind": "hall", "z": -6},
+    {"id": "B2", "label": "站台层", "kind": "platform", "z": -11}
+  ],
+  "regions": [
+    {"id": 1, "level": "B1", "kind": "floor"},
+    {"id": 2, "level": "B1", "kind": "floor"},
+    {"id": 6, "level": "B1", "kind": "floor"},
+    {"id": 7, "level": "B1", "kind": "floor"},
+    {"id": 3, "level": "B1", "kind": "nonwalk"},
+    {"id": 4, "level": "B1", "kind": "nonwalk"},
+    {"id": 5, "level": "B1", "kind": "nonwalk"},
+    {"id": 8, "kind": "ignore"}, {"id": 9, "kind": "ignore"}, {"id": 10, "kind": "ignore"},
+    {"id": 11, "kind": "ignore"}, {"id": 12, "kind": "ignore"}
+  ],
+  "tracks": [],
+  "exits": [
+    {"id": "1", "label": "1号口", "level": "B1", "pos": [125, 482], "desc": "沪南公路 航圆路"},
+    {"id": "2", "label": "2号口", "level": "B1", "pos": [1450, 487], "desc": "沪南公路"},
+    {"id": "3", "label": "3号口", "level": "B1", "pos": [1135, 782], "desc": "沪南公路"}
+  ],
+  "connectors": [],
+  "links": [],
+  "gates": [
+   {"id": "G1", "level": "B1", "pos": [313, 593], "out_pos": [322, 533]},
+   {"id": "G2", "level": "B1", "pos": [489, 612], "out_pos": [489, 630]},
+   {"id": "G3", "level": "B1", "pos": [599, 612], "out_pos": [599, 630]},
+   {"id": "G4", "level": "B1", "pos": [873, 584], "out_pos": [915, 612]}
+  ],
+  "pois": [],
+  "iso": {
+    "tracks": [
+      {"id": "T1", "line": 18, "dir": "往康文路", "iso_a": [1028, 955], "iso_b": [310, 605]},
+      {"id": "T2", "line": 18, "dir": "往航头", "iso_a": [280, 662], "iso_b": [997, 1016]}
+    ],
+    "connectors": [
+      {"id": "C1a", "type": "escalator", "upper": "B1", "lower": "B2", "upper_pos": [422, 576], "lower_iso": [396, 700], "upper_ends": [[450, 576], [394, 576]], "lower_ends_iso": [[452, 530], [396, 700]], "top": true},
+      {"id": "C1b", "type": "stairs", "upper": "B1", "lower": "B2", "upper_pos": [422, 588], "lower_iso": [383, 705], "upper_ends": [[450, 588], [394, 588]], "lower_ends_iso": [[438, 535], [383, 705]], "top": true},
+      {"id": "C1c", "type": "escalator", "upper": "B1", "lower": "B2", "upper_pos": [422, 600], "lower_iso": [369, 711], "upper_ends": [[450, 600], [394, 600]], "lower_ends_iso": [[424, 540], [369, 711]], "top": true},
+      {"id": "C2", "type": "elevator", "upper": "B1", "lower": "B2", "upper_pos": [543, 580], "lower_iso": [560, 770]},
+      {"id": "C3a", "type": "escalator", "upper": "B1", "lower": "B2", "upper_pos": [676, 576], "lower_iso": [760, 887], "upper_ends": [[648, 576], [703, 576]], "lower_ends_iso": [[668, 616], [760, 887]], "top": true},
+      {"id": "C3b", "type": "stairs", "upper": "B1", "lower": "B2", "upper_pos": [676, 588], "lower_iso": [747, 896], "upper_ends": [[648, 588], [703, 588]], "lower_ends_iso": [[654, 624], [747, 896]], "top": true},
+      {"id": "C3c", "type": "escalator", "upper": "B1", "lower": "B2", "upper_pos": [676, 600], "lower_iso": [733, 904], "upper_ends": [[648, 600], [703, 600]], "lower_ends_iso": [[638, 632], [733, 904]], "top": true}
+    ],
+    "platforms": [
+      {"level": "B2", "poly_iso": [[305, 612], [1022, 962], [1002, 1008], [285, 655]]}
+    ]
+  },
+  "notes": "疏散平面图只有 B1 站厅；站台层（岛式）从轴测图读取，iso 块内 a/b 取站台边缘两端。18 号线 6 节 A 型车。 【connectors 细化（按单部设备）】站厅疏散图里每组是上下两条深色条形（扶手线）夹一条浅色带；轴测图里每组是两条带弧形扶手钩的窄条带（自动扶梯）夹一条密踏步线的宽条带（楼梯），所以每组拆成 2 部扶梯 + 1 部楼梯：C1a/C1b/C1c（左侧，x394-450）、C3a/C3b/C3c（右侧，x648-703），a=站厅上条、b=中间楼梯、c=站厅下条。上下端按轴测图判定：两组条带都从站厅向站外侧下行（左侧一组向左下、右侧一组向右下），即上端在靠近站厅中部（电梯）的一侧、下端在靠出入口一侧，top=true，ends[0]=上端、ends[1]=下端。upper_ends 是站厅条形的两端（plan 坐标）；lower_ends_iso 是轴测图里条带的上端（扶手弯钩处，站厅层）和下端（站台面落点）。lower_iso 取条带在站台面的落点（与 lower_ends_iso[1] 相同）。图上没有箭头或上/下文字，扶梯方向无法判断，未写 dir。注意：现有 iso.platforms 的站台轮廓只盖住黄色站台的上半幅（站台下缘比轮廓下边低约 50px），各设备落点落在轮廓下边外侧 2-29px，validate 会提示吸附；按要求未改 platforms。 【gates】站厅层按图上橙色标记写入 4 组（轴测图上付费区为米色，四周画橙色条纹闸机）：G1 西侧 x304-312,y587-605（一块橙色竖条，上方紧挨一段深色短横），G2 x470-508,y607-617 与 G3 x583-615,y607-617 是南侧两排浅橙色短竖条，G4 东侧 x874-882 的两段橙色竖条 y562-577 与 y589-605（中间夹一段深色短横）。G2 与 G3 之间还有一块实心橙色块 x532-557,y603-618，贴在电梯符号下缘（官方文字称该电梯在站厅中央客服中心处），形状与条纹闸机不同，未写成闸机。out_pos 存疑：按轴测图，西/东闸机外侧是站厅两端的非付费区（平面图上 x<311 与 x>878 的深灰绿色块，区域 5/3/4 现被标为 nonwalk），那里没有可走行地面，所以 G1 的 out_pos 落在 1号口通道口 (322,533)、G4 的落在南侧通道 (915,612)，方向不是正外侧；G2/G3 的 out_pos 在南侧通道 (y630)，该通道只有约 26 px 宽，取不到 40 px。1号口通道口（x320-346,y538）按图直接开在站厅浅色区左上角，在西闸机北侧约 55 px，图上没有画那里的闸机。图上没有安检字样或安检机符号，未写 security。"
+}
