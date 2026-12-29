@@ -67,7 +67,7 @@ python3 scripts/crawl_official.py      # 首次或更新官方数据
 
 ## 发布
 
-- 线上地址：https://rickhuang2001.github.io/metro-nav/ （GitHub Pages，发布 `main` 分支的 `app/` 目录）
-- 更新：`git add -A && git commit -m "..." && git push`，Pages 自动重新发布。
+- 线上地址：https://rickhuang2001.github.io/metro-nav/ （GitHub Pages，发布 `gh-pages` 分支，内容就是 `app/`）
+- 项目代码在 `main` 分支；`gh-pages` 只放静态网页，由 `python3 scripts/publish.py "说明"` 生成并推送，Pages 随即重新发布。
 - 仓库里不含官方站层图（`data/img/`）和预处理产物（`work/`），需要时按上面"重新构建数据"的步骤重新生成。
 - 本地局域网：`python3 scripts/serve.py 8765`。
