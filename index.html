@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#10161d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>地铁车厢导航 · 上海</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>地铁车厢导航</h1>
+  <span class="sub">上海轨道交通 · 在哪节车厢等车，下车最快到出口</span>
+</header>
+
+<main>
+  <form id="plan" autocomplete="off">
+    <div class="row">
+      <div class="col">
+        <label>出发站</label>
+        <button type="button" class="pick" id="fromStation" data-role="from">选择车站</button>
+        <select id="fromExit" aria-label="出发站出入口"></select>
+      </div>
+      <button type="button" id="swap" title="交换" aria-label="交换出发站和目的站">⇅</button>
+      <div class="col">
+        <label>目的站</label>
+        <button type="button" class="pick" id="toStation" data-role="to">选择车站</button>
+        <select id="toExit" aria-label="目的站出入口"></select>
+      </div>
+    </div>
+    <div class="opts">
+      <label class="chk"><input type="checkbox" id="accessible"> 带行李 / 无障碍（优先电梯）</label>
+      <button type="submit" id="go">规划路线</button>
+    </div>
+  </form>
+
+  <section id="result" aria-live="polite"></section>
+  <section id="about">
+    <details>
+      <summary>说明</summary>
+      <p>数据来自上海地铁官网的站层图、出入口与无障碍电梯信息，以及官方路径查询的区间运行时间。
+      车厢位置按各线编组推算，并用官方电梯说明中的屏蔽门编号校准；屏蔽门编号仅供参考，以现场为准。</p>
+      <p>已建模车站：<span id="modelCount">–</span> 个；其余车站按估算时间给出路线，暂不提供车厢建议。</p>
+      <p>进地铁前先缓存，站内没信号也能查：
+        <button type="button" id="offline" class="mini">离线缓存已建模车站</button>
+        <span id="offlineMsg" class="tip"></span></p>
+      <p class="tip">iPhone：Safari 打开后点“分享 → 添加到主屏幕”；Android：浏览器菜单里选“添加到主屏幕”。</p>
+    </details>
+  </section>
+</main>
+
+<div id="picker" class="modal" hidden>
+  <div class="sheet">
+    <div class="sheet-head">
+      <input id="pickerSearch" type="search" placeholder="搜索站名 / 拼音首字母" autocomplete="off">
+      <button type="button" id="pickerClose" aria-label="关闭">✕</button>
+    </div>
+    <div id="lineChips" class="chips"></div>
+    <ul id="pickerList"></ul>
+  </div>
+</div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
